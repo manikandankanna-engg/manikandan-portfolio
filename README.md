@@ -1,2 +1,0 @@
-# manikandan-portfolio
-manikandan-portfolio
